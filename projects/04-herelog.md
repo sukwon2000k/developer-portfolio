@@ -1,45 +1,46 @@
-# 04. HereLog — 위치 기반 기록 공유
+# HereLog
 
-[← 포트폴리오](../README.md) · [원본 저장소 안내](../REPOSITORIES.md)
+**위치 권한을 거절해도 글은 남길 수 있게**
 
-**형태:** 개인 프로젝트  
-**기술:** PHP · MySQL · JavaScript · Kakao Maps API  
-**코드:** [herelog_solution](https://github.com/sukwon2000k/herelog_solution) · [초기 화면 HereLog](https://github.com/sukwon2000k/HereLog)
+SETLOG에서 친구들과 사진을 주고받다 보니, 찍은 장소까지 지도에 모아 보면 재밌을 것 같았습니다. 친구마다 어떤 곳에서 시간을 보내는지 한눈에 보고 싶었습니다.
 
-## 한눈에 보기
+개인 프로젝트 · 방 권한, 게시글과 지도 흐름
 
-방을 생성·초대하고 방별 게시글과 위치 정보를 공유하는 웹 프로젝트입니다.
+[← 전체 프로젝트](../README.md)　·　[소스 코드](https://github.com/sukwon2000k/herelog_solution)
 
-## 프로젝트의 목표
+| 기록할 방 선택 | 사진과 글 작성 | 방에 저장한 기록 |
+|:---:|:---:|:---:|
+| <img src="../screens/room.webp" width="215" alt="기록할 방 선택"> | <img src="../screens/write.webp" width="215" alt="사진과 글 작성"> | <img src="../screens/board.webp" width="215" alt="방에 저장한 기록"> |
 
-함께하는 사람들의 기록을 방 단위로 모으고, 게시글을 위치 정보와 연결해 지도에서도 살펴볼 수 있도록 구성한 프로젝트입니다. 기록과 장소의 연결을 방별 멤버 권한 및 관계 데이터 저장으로 구현했습니다.
+## 사용 순서
 
-## 코드로 확인한 기능
+1. 친구들과 쓸 방을 만들거나 참여합니다.
+2. 방 안에서 사진과 글을 작성합니다. 장소가 필요할 때만 위치를 추가합니다.
+3. 방의 기록에서 글을 확인합니다. 좌표가 있는 글은 지도에서도 열 수 있습니다.
 
-- 회원가입·로그인과 비밀번호 해시 검증
-- 방 코드로 참여, 방 소유자/멤버 역할과 접근 제어
-- 방별 게시글·위치 마커의 연관 데이터 저장
-- MySQL Prepared Statement를 이용한 다수 데이터 처리
-- 게시글과 지도 마커를 함께 저장할 때 트랜잭션 사용
-- Kakao Maps 역지오코딩 및 가까운 장소 탐색
+## 사진부터 올릴 수 있게
 
-## 코드 확인
+사진을 올리려는데 위치를 가져오느라 작성을 마치지 못하면 순서가 잘못됐다고 생각했습니다.
 
-- [회원가입](https://github.com/sukwon2000k/herelog_solution/blob/main/board/signup.php)
-- [로그인](https://github.com/sukwon2000k/herelog_solution/blob/main/board/login.php)
-- [방 권한 및 멤버 처리](https://github.com/sukwon2000k/herelog_solution/blob/main/config/room.php)
-- [게시글·위치 저장](https://github.com/sukwon2000k/herelog_solution/blob/main/board/create_post.php)
-- [지도 연동](https://github.com/sukwon2000k/herelog_solution/blob/main/js/post.js)
+방을 고르고 사진을 쓰는 흐름을 먼저 두고, 위치는 선택 사항으로 뒀습니다. 같은 장소의 기록은 마커로 묶고 저장을 마치면 원래 방으로 돌아갑니다. 채팅은 미해결 부분이 있어 이 안내에서 제외했습니다.
 
-## 현재 검토 범위
+### 위치 응답이 늦을 때
 
-인증·방 권한·게시글 저장 코드를 검토했습니다. 앱 전체의 실행 및 채팅 기능의 동작 검증은 별도 과제입니다.
+저장을 눌렀다면 좌표를 기다리는 시간은 최대 3.5초입니다. 위치를 받지 못하면 사진과 글만 남깁니다.
 
-## 향후 개선 계획
+## 사용 기술
 
-- **업로드 검증:** 프로필 이미지의 파일 형식·크기 검증과 안전한 저장 방식 보강
-- **인증·권한:** 로그인 후 세션 갱신, 요청 위조 방어, 다른 방의 기록 접근 차단 점검
-- **실패 처리:** 파일 저장 후 DB 저장이 실패하는 상황에서 파일 정리 및 일관성 확보
-- **실행 검증:** 가입→방 참여→기록·마커 저장의 핵심 흐름과 채팅 기능 확인
+| 구분 | 도구와 기술 | 어디에 썼는지 |
+| --- | --- | --- |
+| 웹 화면 | HTML · CSS · JavaScript | 방을 먼저 고르고 사진과 글을 작성합니다. |
+| 백엔드 | PHP · 세션 | 로그인과 방 참여 여부를 확인하고 게시글과 댓글을 처리합니다. |
+| DB | MySQL · SQL | 방 멤버, 게시글, 위치를 분리하고 각각의 키로 연결합니다. |
+| 위치와 지도 | Geolocation API · Kakao Maps | 좌표가 있는 글만 지도에 표시합니다. 위치 권한을 거절해도 글을 남길 수 있습니다. |
 
-후속 개선 과제이며 업데이트 일정은 미정입니다. 구현·검증을 완료한 항목부터 반영할 예정입니다.
+## 코드와 자료
+
+[위치와 작성](https://github.com/sukwon2000k/herelog_solution/blob/main/js/post.js) · [게시글 저장](https://github.com/sukwon2000k/herelog_solution/blob/main/board/create_post.php) · [지도와 방](https://github.com/sukwon2000k/herelog_solution/blob/main/js/room.js) · [DB 준비](https://github.com/sukwon2000k/herelog_solution/blob/main/database/README.md)
+
+---
+
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 부산 관광·상권 분석](05-busan-analysis.md)

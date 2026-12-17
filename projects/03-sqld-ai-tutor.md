@@ -1,42 +1,46 @@
-# 03. SQLD AI Tutor — 교사형 학습 챗봇
+# SQLD AI Tutor
 
-[← 포트폴리오](../README.md) · [원본 저장소 안내](../REPOSITORIES.md)
+**방금 읽은 SQL 개념을 문제로 풀면**
 
-**형태:** 개인 프로젝트  
-**기술:** Python · Streamlit · LangChain · Chroma · OpenAI API  
-**코드:** [streamlitchatbot](https://github.com/sukwon2000k/streamlitchatbot) · [초기 개발판 chatbot](https://github.com/sukwon2000k/chatbot)
+SQLD를 준비하던 중 수업에서 AI 챗봇 과제가 나왔습니다. 개념을 읽을 때는 알 것 같다가도 문제로 만나면 헷갈려서, 공부한 자리에서 바로 문제를 풀 수 있게 만들었습니다.
 
-## 한눈에 보기
+개인 프로젝트 · 학습 자료 선별, 검색과 채점 흐름
 
-SQLD 자격증 학습을 돕기 위한 질의응답·개념 검색·연습문제 출제 및 채점 서비스입니다.
+[← 전체 프로젝트](../README.md)　·　[소스 코드](https://github.com/sukwon2000k/streamlitchatbot)
 
-## 프로젝트의 목표
+<img src="../screens/tutor.webp" width="825" alt="질문과 연습문제 선택">
 
-SQLD 학습에서 개념 검색, 문제 풀이, 채점, 약점 확인을 하나의 흐름으로 연결하는 것이 목표입니다. 검색 근거를 활용하는 설명과 학습 기록을 연결해, 다음에 복습할 단원을 확인할 수 있도록 구성했습니다.
+## 사용 순서
 
-## 코드로 확인한 기능
+1. 학습할 단원을 고릅니다. 예를 들어 COUNT(*)와 COUNT(열)의 차이를 물어본 다음 같은 주제로 문제를 요청합니다.
+2. 라디오 버튼으로 답하고 채점합니다. 틀린 문제의 해설과 누적 정답률을 확인합니다.
 
-- RAG 자료를 Chroma에 임베딩하고 유사도 검색
-- 벡터 검색이 어려울 때 키워드 검색으로 폴백
-- 과목·단원·난이도별 문제 추출과 답안 채점
-- 문제 풀이 기록, 중복 채점 방지, 약점 단원 집계
-- LangChain Agent와 기능별 Tool 호출
-- 방문자별 학습 상태 파일 분리 및 세션별 LLM 사용량 제한
-- unittest 기반 로직 테스트
+## 학습 자료를 고르면서
 
-## 확인할 코드
+시험공부와 수업 과제를 함께 하면서 설명을 읽고 문제를 따로 찾던 시간을 줄이고 싶었습니다.
 
-- [RAG 서비스](https://github.com/sukwon2000k/streamlitchatbot/blob/main/src/rag_service.py)
-- [문제 출제·채점](https://github.com/sukwon2000k/streamlitchatbot/blob/main/src/quiz_service.py)
-- [학습 상태 기록](https://github.com/sukwon2000k/streamlitchatbot/blob/main/src/memory_service.py)
-- [Agent 연동](https://github.com/sukwon2000k/streamlitchatbot/blob/main/src/agent_service.py)
-- [단위 테스트](https://github.com/sukwon2000k/streamlitchatbot/blob/main/tests/test_core.py)
+공식 기출 자료를 충분히 확보하기 어려워 블로그와 카페 등의 학습 자료를 검토했습니다. 연습문제는 공식 기출과 구분합니다. 자료를 열람했다는 사실만으로 재배포 권한이 생기지 않아 원문을 이 안내에 싣지 않았습니다.
 
-## 향후 개선 계획
+### 예시 질문
 
-- **검색 평가:** 고정된 질문과 기대 근거를 마련해 검색 결과 및 키워드 폴백 품질 평가
-- **학습 기록:** JSON 파일 기반 저장을 보완해 재시작·동시 저장 시의 기록 유지와 일관성 강화
-- **구조·검증:** UI와 제어 흐름의 역할 분리 및 검색→문제→채점 흐름의 통합 테스트 보강
-- **자료 관리:** 문제은행의 공개 범위와 정답 접근 경계 점검
+> 값이 10, NULL, 10인 세 행에서 COUNT(*), COUNT(열), COUNT(DISTINCT 열)은 각각 얼마야?
 
-후속 개선 과제이며 업데이트 일정은 미정입니다. 초기 버전과 클라우드 배포용 버전은 하나의 프로젝트로 정리했습니다.
+행 전체를 세면 3, NULL을 제외하면 2, 중복까지 제외하면 1입니다. 같은 열로 조건을 하나씩 바꿔 가며 차이를 볼 수 있습니다.
+
+## 사용 기술
+
+| 구분 | 도구와 기술 | 어디에 썼는지 |
+| --- | --- | --- |
+| 화면 | Python · Streamlit | 개념을 물어본 자리에서 문제를 풀고 채점과 해설을 봅니다. |
+| 질문 처리 | LangChain · Agent / Tool | 질문에 따라 자료 검색, 출제, 채점 도구를 호출합니다. |
+| 벡터 DB | Chroma · RAG | 선별한 학습 자료에서 질문과 관련된 부분을 찾습니다. |
+| AI와 예외 처리 | OpenAI API · 키워드 검색 | 답변을 생성하고 벡터 검색이 어려울 때는 키워드로 자료를 찾습니다. |
+| 학습 기록 | 세션 상태 · 학습 이력 | 답안을 기록해 누적 정답률과 약한 단원을 보여 줍니다. |
+
+## 코드와 자료
+
+[검색과 대체 경로](https://github.com/sukwon2000k/streamlitchatbot/blob/main/src/rag_service.py) · [문제와 채점](https://github.com/sukwon2000k/streamlitchatbot/blob/main/src/quiz_service.py) · [학습 기록](https://github.com/sukwon2000k/streamlitchatbot/blob/main/src/memory_service.py) · [자료 정책](https://github.com/sukwon2000k/streamlitchatbot/blob/main/docs/%EC%9B%90%EC%9E%90%EB%A3%8C_%EC%A0%80%EC%9E%91%EA%B6%8C_%EB%B0%8F_%EA%B0%B1%EC%8B%A0%EC%A0%95%EC%B1%85.md)
+
+---
+
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 배터리 지킴이](09-battery-guardian.md)
