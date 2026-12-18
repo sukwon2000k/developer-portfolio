@@ -29,9 +29,9 @@
 | [HereLog](https://github.com/sukwon2000k/herelog_solution/blob/main/README.md) | 개인 | 위치 없이 사진 남기기 | 공유용 버전 준비 |
 | [부산 관광·상권 분석](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/busan/README.md) | 4인 팀 프로젝트 | 관광 소비와 상권 변화 | 히트맵과 대시보드 |
 | [SQLD AI Tutor](https://github.com/sukwon2000k/streamlitchatbot/blob/main/README.md) | 개인 | 개념 검색과 정답 확인 | 검색과 채점 분리 |
-| [배터리 지킴이](https://github.com/sukwon2000k/battery-guardian/blob/main/README.md) | 개인 | 잠든 뒤 배터리 보호 | 보호 조건과 실기기 검수 |
+| [배터리 지킴이](https://github.com/sukwon2000k/battery-guardian/blob/main/README.md) | 개인 | 잠든 뒤 배터리 보호 | Google Play 내부 테스트와 실기기 검수 |
 | [조달로 살아남기](https://github.com/sukwon2000k/jodalsurvival/blob/main/README.md) | 개인 | 납품 결정 전후의 비용 | 한 턴의 계산과 화면 검수 |
-| [야마시타 보물 찾으러 갈 사람 구합니다.](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/yamashita/README.md) | 개인 · 개발 중 | 혼자 판 굴에서 만난 흔적 | 데모 제작과 플레이 검수 |
+| [야마시타 보물 찾으러 갈 사람 구합니다.](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/yamashita/README.md) | 개인 · 개발 중 | 혼자 판 굴에서 만난 흔적 | 초기 데모와 R-28 굴착 검수 |
 
 ## 제가 직접 판단한 부분
 
