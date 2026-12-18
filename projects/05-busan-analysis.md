@@ -1,5 +1,7 @@
 # 부산 관광·상권 분석
 
+[최신 사용법과 AI 활용 기록](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/busan/README.md)
+
 **관광객이 몰리는 곳에서 주변 상권으로**
 
 관광객이 늘었는데도 문을 닫는 가게가 많다는 게 모순처럼 보였습니다. 처음엔 관광객이 일부 지역에만 몰려서 그렇다고 생각했습니다.
@@ -42,4 +44,4 @@
 
 ---
 
-[전체 프로젝트](../README.md)　·　[다음 프로젝트 · SQLD AI Tutor](03-sqld-ai-tutor.md)
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · SQLD AI Tutor](https://github.com/sukwon2000k/streamlitchatbot/blob/main/README.md)

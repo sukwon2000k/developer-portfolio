@@ -1,5 +1,7 @@
 # HereLog
 
+[최신 사용법과 AI 활용 기록](https://github.com/sukwon2000k/herelog_solution/blob/main/README.md)
+
 **위치 권한을 거절해도 글은 남길 수 있게**
 
 SETLOG에서 친구들과 사진을 주고받다 보니, 찍은 장소까지 지도에 모아 보면 재밌을 것 같았습니다. 친구마다 어떤 곳에서 시간을 보내는지 한눈에 보고 싶었습니다.
@@ -43,4 +45,4 @@ SETLOG에서 친구들과 사진을 주고받다 보니, 찍은 장소까지 지
 
 ---
 
-[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 부산 관광·상권 분석](05-busan-analysis.md)
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 부산 관광·상권 분석](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/busan/README.md)

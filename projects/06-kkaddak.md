@@ -1,5 +1,7 @@
 # 까딱
 
+[최신 사용법과 AI 활용 기록](https://github.com/sukwon2000k/kkaddak/blob/main/README.md)
+
 **손에 양념이 묻었을 때 영상을 멈추려면?**
 
 요리 영상을 보면서 따라 하다 보면, 꼭 두 손에 양념이 묻었을 때 다음 장면으로 넘어갔습니다. 영상을 잠깐 멈추려고 매번 손을 씻는 게 번거로웠습니다.
@@ -45,4 +47,4 @@
 
 ---
 
-[전체 프로젝트](../README.md)　·　[다음 프로젝트 · PlayBridge](01-playbridge.md)
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · GachaSpace](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/gachaspace/README.md)

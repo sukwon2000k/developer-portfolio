@@ -1,5 +1,7 @@
 # SQLD AI Tutor
 
+[최신 사용법과 AI 활용 기록](https://github.com/sukwon2000k/streamlitchatbot/blob/main/README.md)
+
 **방금 읽은 SQL 개념을 문제로 풀면**
 
 SQLD를 준비하던 중 수업에서 AI 챗봇 과제가 나왔습니다. 개념을 읽을 때는 알 것 같다가도 문제로 만나면 헷갈려서, 공부한 자리에서 바로 문제를 풀 수 있게 만들었습니다.
@@ -43,4 +45,4 @@ SQLD를 준비하던 중 수업에서 AI 챗봇 과제가 나왔습니다. 개�
 
 ---
 
-[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 배터리 지킴이](09-battery-guardian.md)
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 배터리 지킴이](https://github.com/sukwon2000k/battery-guardian/blob/main/README.md)

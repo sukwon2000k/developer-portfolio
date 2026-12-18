@@ -1,5 +1,7 @@
 # 야마시타
 
+[최신 사용법과 AI 활용 기록](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/yamashita/README.md)
+
 **내가 판 땅굴에 다른 사람이 있다면**
 
 땅을 파는 게임에서 느꼈던 재미에 사람에 대한 공포를 더해 보고 싶었습니다.
@@ -39,4 +41,4 @@
 
 ---
 
-[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 까딱](06-kkaddak.md)
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 까딱](https://github.com/sukwon2000k/kkaddak/blob/main/README.md)

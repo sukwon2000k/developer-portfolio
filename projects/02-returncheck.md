@@ -1,5 +1,7 @@
 # ReturnCheck
 
+[최신 사용법과 AI 활용 기록](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/returncheck/README.md)
+
 **회사명이 찍힌 영수증에서 환불 절차까지**
 
 일본에 갔을 때 친구에게 일이 생겨 항공권을 취소해야 했습니다. 대행사를 통해 예약한 표라 취소 절차가 복잡했습니다.
@@ -57,4 +59,4 @@
 
 ---
 
-[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 사진 정리함](08-photo-sort.md)
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 사진 정리함](https://github.com/sukwon2000k/phot-auto-sort-web/blob/main/README.md)

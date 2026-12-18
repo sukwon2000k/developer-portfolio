@@ -1,4 +1,4 @@
-# 이석원　·　웹 개발
+# 이석원　·　AI 활용 개발자
 
 **내가 불편한 것부터 직접 만들어 해결하자.**
 
@@ -6,32 +6,35 @@
 
 [코드 바로 찾기](REPOSITORIES.md)　·　[까딱 사용해 보기](https://kkaddak.duckdns.org/)　·　[가챠스페이스 열기](https://gachaspace.duckdns.org/)
 
-## 먼저 보여 드리고 싶은 네 가지
+## 대표 프로젝트
+
+화면을 누르면 해당 프로젝트의 사용법과 실제 작동 화면이 열립니다.
 
 <table>
-<tr><td width="25%" align="center"><a href="projects/06-kkaddak.md"><img src="screens/kk.webp" height="135" alt="브라우저 테스트와 PC 제어"><br><strong>까딱</strong></a></td>
-<td width="25%" align="center"><a href="projects/01-playbridge.md"><img src="screens/approve.webp" height="135" alt="매칭 신청과 운영진 승인"><br><strong>PlayBridge</strong></a></td>
-<td width="25%" align="center"><a href="projects/07-gachaspace.md"><img src="screens/roulette.webp" height="135" alt="초대부터 선물 선택까지"><br><strong>GachaSpace</strong></a></td>
-<td width="25%" align="center"><a href="projects/02-returncheck.md"><img src="screens/refundSample.webp" height="135" alt="규정 검색과 환불액 계산"><br><strong>ReturnCheck</strong></a></td></tr>
+<tr><td width="25%" align="center"><a href="https://github.com/sukwon2000k/kkaddak/blob/main/README.md"><img src="screens/kk.webp" height="135" alt="브라우저 테스트와 PC 제어"><br><strong>까딱</strong></a></td>
+<td width="25%" align="center"><a href="https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/playbridge/README.md"><img src="screens/approve.webp" height="135" alt="매칭 신청과 운영진 승인"><br><strong>PlayBridge</strong></a></td>
+<td width="25%" align="center"><a href="https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/gachaspace/README.md"><img src="screens/roulette.webp" height="135" alt="초대부터 선물 선택까지"><br><strong>GachaSpace</strong></a></td>
+<td width="25%" align="center"><a href="https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/returncheck/README.md"><img src="screens/refundSample.webp" height="135" alt="규정 검색과 환불액 계산"><br><strong>ReturnCheck</strong></a></td></tr>
 </table>
 
-| 프로젝트 | 만들면서 바꾼 부분 | 기술 |
-|---|---|---|
-| **[까딱](projects/06-kkaddak.md)** | 손이 카메라 밖으로 사라지면 드래그를 끝내도록 했습니다. | React · MediaPipe · Electron |
-| **[PlayBridge](projects/01-playbridge.md)** | 한 팀을 승인한 뒤 다른 신청 팀이 계속 기다리지 않게 했습니다. | React · FastAPI · PostgreSQL |
-| **[GachaSpace](projects/07-gachaspace.md)** | 지인들이 휴대폰으로만 들어와서 첫 화면과 초대 과정을 바꿨습니다. | React · AWS Lambda · DynamoDB |
-| **[ReturnCheck](projects/02-returncheck.md)** | 회사와 상품이 같으면 규정을 다시 쓰고 취소일에 맞춰 금액만 계산합니다. | Netlify Functions · OpenAI API |
+## 프로젝트별 사용 안내
 
-## 그 밖에 만든 것들
+| 프로젝트 | 구분 | 사용 흐름 | AI를 활용한 부분 |
+| --- | --- | --- | --- |
+| [까딱](https://github.com/sukwon2000k/kkaddak/blob/main/README.md) | 개인 | 손짓으로 영상 제어 | 손 인식과 입력 제어 |
+| [GachaSpace](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/gachaspace/README.md) | 개인 · 개발 중 | 초대 화면을 PC에서 모바일로 | 모바일 참여 화면 |
+| [PlayBridge](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/playbridge/README.md) | 4인 팀 프로젝트 | 신청과 승인을 나눈 이유 | 매칭 요청 오류 분석 |
+| [ReturnCheck](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/returncheck/README.md) | 개인 | 영수증 한 장으로 환불 안내 | 영수증 읽기와 규정 검색 |
+| [사진 정리함](https://github.com/sukwon2000k/phot-auto-sort-web/blob/main/README.md) | 개인 | 대용량 사진 전송과 분류 | 이미지 분류와 전이학습 |
+| [HereLog](https://github.com/sukwon2000k/herelog_solution/blob/main/README.md) | 개인 | 위치 없이 사진 남기기 | 공유용 버전 준비 |
+| [부산 관광·상권 분석](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/busan/README.md) | 4인 팀 프로젝트 | 관광 소비와 상권 변화 | 히트맵과 대시보드 |
+| [SQLD AI Tutor](https://github.com/sukwon2000k/streamlitchatbot/blob/main/README.md) | 개인 | 개념 검색과 정답 확인 | 검색과 채점 분리 |
+| [배터리 지킴이](https://github.com/sukwon2000k/battery-guardian/blob/main/README.md) | 개인 | 잠든 뒤 배터리 보호 | 보호 조건과 실기기 검수 |
+| [조달로 살아남기](https://github.com/sukwon2000k/jodalsurvival/blob/main/README.md) | 개인 | 납품 결정 전후의 비용 | 한 턴의 계산과 화면 검수 |
+| [야마시타 보물 찾으러 갈 사람 구합니다.](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/yamashita/README.md) | 개인 · 개발 중 | 혼자 판 굴에서 만난 흔적 | 데모 제작과 플레이 검수 |
 
-| 분야 | 프로젝트 | 살펴볼 부분 |
-|---|---|---|
-| 웹 | [사진 정리함](projects/08-photo-sort.md) | 마지막 조각에서 실패해도 처음부터 보내지 않도록 |
-| 웹 | [HereLog](projects/04-herelog.md) | 위치 권한을 거절해도 글은 남길 수 있게 |
-| 데이터·AI | [부산 관광·상권 분석](projects/05-busan-analysis.md) | 관광객이 몰리는 곳에서 주변 상권으로 |
-| 데이터·AI | [SQLD AI Tutor](projects/03-sqld-ai-tutor.md) | 방금 읽은 SQL 개념을 문제로 풀면 |
-| 앱 | [배터리 지킴이](projects/09-battery-guardian.md) | 밤새 방전돼 아침 알람을 놓친 뒤 |
-| 게임 | [조달로 살아남기](projects/10-jodal.md) | 직접 주문을 받으면서 배우는 공공조달 |
-| 게임 | [야마시타](projects/11-yamashita.md) | 내가 판 땅굴에 다른 사람이 있다면 |
+## 제가 직접 판단한 부분
 
-PlayBridge와 부산 분석은 팀 프로젝트입니다. 가챠스페이스, 배터리 지킴이, 조달로 살아남기, 야마시타는 제가 기획하고 직접 사용해 보면서 수정 방향과 디자인을 정했습니다. 코드는 AI로 작성했습니다.
+PlayBridge에서는 매칭과 후기, 커뮤니티 화면과 API 개발을 주도하고 EC2 배포와 Android 앱 전환을 맡았습니다. 부산 분석에서는 상권 자료를 정리하고 구·군별 신규·폐업 추이를 비교했습니다.
+
+GachaSpace, 배터리 지킴이, 조달로 살아남기, 야마시타는 제가 기획하고 직접 써 보면서 예외 상황과 수정 방향을 정했습니다. 코드는 AI가 작성했습니다.

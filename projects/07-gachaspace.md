@@ -1,5 +1,7 @@
 # GachaSpace
 
+[최신 사용법과 AI 활용 기록](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/gachaspace/README.md)
+
 **보내는 사람은 예산을 정하고, 받는 사람은 선물을 고릅니다**
 
 지인에게 줄 생일 선물을 고르는데, 뭘 사 줄지도 얼마를 쓸지도 애매했습니다. 뽑기는 재미있어도 막상 원하지 않는 선물이 나오면 아쉬울 것 같았습니다.
@@ -15,7 +17,7 @@
 ## 사용 순서
 
 1. 방을 만들고 등급별 선물과 수량, 뽑힐 확률을 정합니다. 많은 선물은 엑셀로 한 번에 등록합니다.
-2. 초대받은 사람은 링크로 입장해 룰렛이나 캡슐 뽑기로 등급을 뽑습니다.
+2. 초대받은 사람은 링크로 입장해 룰렛을 돌려 등급 교환권을 얻습니다.
 3. 선물 도감에서 해당 등급의 선물을 직접 고릅니다.
 
 ## PC에서 모바일로 바꾼 이유
@@ -43,4 +45,4 @@
 
 ---
 
-[전체 프로젝트](../README.md)　·　[다음 프로젝트 · ReturnCheck](02-returncheck.md)
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · PlayBridge](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/playbridge/README.md)

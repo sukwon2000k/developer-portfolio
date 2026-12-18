@@ -1,5 +1,7 @@
 # 사진 정리함
 
+[최신 사용법과 AI 활용 기록](https://github.com/sukwon2000k/phot-auto-sort-web/blob/main/README.md)
+
 **마지막 조각에서 실패해도 처음부터 보내지 않도록**
 
 여행 사진에서 음식 사진만 따로 모으고 싶었습니다. 셀카와 풍경 사이에서 한 장씩 찾는 게 번거로워 ZIP으로 묶었더니, 이번엔 용량이 커서 업로드가 되지 않았습니다.
@@ -43,4 +45,4 @@
 
 ---
 
-[전체 프로젝트](../README.md)　·　[다음 프로젝트 · HereLog](04-herelog.md)
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · HereLog](https://github.com/sukwon2000k/herelog_solution/blob/main/README.md)

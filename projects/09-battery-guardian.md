@@ -1,5 +1,7 @@
 # 배터리 지킴이
 
+[최신 사용법과 AI 활용 기록](https://github.com/sukwon2000k/battery-guardian/blob/main/README.md)
+
 **밤새 방전돼 아침 알람을 놓친 뒤**
 
 자기 전에 영상을 보다가 잠들어도 다음 날 아침에는 알람을 들을 수 있어야 했습니다.
@@ -44,4 +46,4 @@
 
 ---
 
-[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 조달로 살아남기](10-jodal.md)
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 조달로 살아남기](https://github.com/sukwon2000k/jodalsurvival/blob/main/README.md)

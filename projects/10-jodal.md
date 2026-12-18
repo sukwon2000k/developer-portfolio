@@ -1,5 +1,7 @@
 # 조달로 살아남기
 
+[최신 사용법과 AI 활용 기록](https://github.com/sukwon2000k/jodalsurvival/blob/main/README.md)
+
 **직접 주문을 받으면서 배우는 공공조달**
 
 공공조달이 낯선 사람도 작은 회사의 사장이 돼서 주문을 받고 직접 납품해 보면 무슨 일인지 감이 올 것 같았습니다.
@@ -42,4 +44,4 @@
 
 ---
 
-[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 야마시타](11-yamashita.md)
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · 야마시타 보물 찾으러 갈 사람 구합니다.](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/yamashita/README.md)

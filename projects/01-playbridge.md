@@ -1,5 +1,7 @@
 # PlayBridge
 
+[최신 사용법과 AI 활용 기록](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/playbridge/README.md)
+
 **따로 연락하던 친선전 신청을 동호회 안에서**
 
 상대 동호회를 찾고 일정을 맞추려면 각자 아는 사람에게 일일이 연락해야 했습니다. 저희는 동호회를 관리하는 곳에서 다른 팀과 친선전까지 잡을 수 있게 하자고 했습니다.
@@ -51,4 +53,4 @@
 
 ---
 
-[전체 프로젝트](../README.md)　·　[다음 프로젝트 · GachaSpace](07-gachaspace.md)
+[전체 프로젝트](../README.md)　·　[다음 프로젝트 · ReturnCheck](https://github.com/sukwon2000k/developer-portfolio/blob/main/projects/returncheck/README.md)
