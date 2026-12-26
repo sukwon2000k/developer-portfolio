@@ -2,11 +2,14 @@
 
 **내가 판 땅굴에 다른 사람이 있다면**
 
+[← 전체 프로젝트](../../README.md)　·　[Windows 데모 문의](mailto:lgw2002k@naver.com?subject=Yamashita%20Windows%20demo)　·　[검수 도식](https://sukwon-dev.broaddeer.chatgpt.site/assets/sukwon-portfolio.pdf#page=40)
+
+| 개인 · 개발 중 | Godot · Blender |
+| --- | --- |
+| **담당** | 세계관·굴착 규칙 기획과 전문 AI 채팅방 4개 운영·검수 · 코드는 AI가 작성 |
+| **지형 검증** | R-28의 돌 주변 8곳에서 19,208지점을 비교했습니다. 25cm를 넘는 틈이 5,848지점에서 0지점으로 줄었습니다. |
+
 땅을 파는 게임에서 느꼈던 재미에 사람에 대한 공포를 더해 보고 싶었습니다.
-
-개인 프로젝트 · 개발 중 · 세계관·경제 규칙 기획, AI 작업 배정, 플레이·디자인 검수 · 코드 작성은 AI가 담당
-
-[← 전체 프로젝트](../../README.md)　·　[Windows 데모 문의](mailto:lgw2002k@naver.com?subject=Yamashita%20Windows%20demo)
 
 <img src="../../screens/isle.webp" width="825" alt="섬에 도착한 주인공의 시점">
 

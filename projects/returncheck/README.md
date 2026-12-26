@@ -2,11 +2,14 @@
 
 **회사명이 찍힌 영수증에서 환불 절차까지**
 
+[← 전체 프로젝트](../../README.md)　·　[리턴체크 열기](https://perfectreturncheck.netlify.app/)　·　[재조회 테스트](https://sukwon-dev.broaddeer.chatgpt.site/assets/sukwon-portfolio.pdf#page=16)
+
+| 개인 | Node.js · OpenAI API |
+| --- | --- |
+| **담당** | 영수증 인식과 환불 규정 검색, 취소일별 계산 구현 |
+| **모의 검증** | 모의 테스트에서 취소일을 바꿔도 규정은 한 번만 검색했고 예상액은 30만 원에서 21만 원으로 바뀌었습니다. |
+
 일본에 갔을 때 친구에게 일이 생겨 항공권을 취소해야 했습니다. 대행사를 통해 예약한 표라 취소 절차가 복잡했습니다.
-
-개인 프로젝트 · 정보 추출, 규정 검색과 환불 계산 설계 및 구현
-
-[← 전체 프로젝트](../../README.md)　·　[리턴체크 열기](https://perfectreturncheck.netlify.app/)
 
 <p><img src="../../screens/rc.webp" width="400" alt="환불 조회 시작"> <img src="../../screens/form.webp" width="173" alt="읽어 온 조건 확인"> <img src="../../screens/refundSample.webp" width="173" alt="취소일과 예상 환불액"></p>
 

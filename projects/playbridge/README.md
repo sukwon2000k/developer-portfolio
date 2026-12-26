@@ -2,11 +2,14 @@
 
 **따로 연락하던 친선전 신청을 동호회 안에서**
 
+[← 전체 프로젝트](../../README.md)　·　[팀 저장소](https://github.com/mi2o2im8/DebugNet)　·　[매칭 코드](https://github.com/mi2o2im8/DebugNet/blob/main/backend/app/services/match_service.py)　·　[PDF 13쪽](https://sukwon-dev.broaddeer.chatgpt.site/assets/sukwon-portfolio.pdf#page=13)
+
+| 4인 팀 | React · FastAPI |
+| --- | --- |
+| **담당** | 매칭·후기·커뮤니티 화면과 API 개발 주도, EC2 배포와 Android 전환 |
+| **마감 검증** | 20시 종료 경기로 19시 59분에는 신청 가능, 20시에는 마감임을 함수 테스트로 확인했습니다. |
+
 상대 동호회를 찾고 일정을 맞추려면 각자 아는 사람에게 일일이 연락해야 했습니다. 저희는 동호회를 관리하는 곳에서 다른 팀과 친선전까지 잡을 수 있게 하자고 했습니다.
-
-4인 팀 프로젝트 · 매칭, 후기, 커뮤니티 화면과 API 주도 개발 · 서버 배포, Android 전환
-
-[← 전체 프로젝트](../../README.md)　·　[팀 저장소](https://github.com/mi2o2im8/DebugNet)
 
 | 상대 팀 찾기 | 경기장과 일정 확인 | 운영진의 신청 관리 |
 |:---:|:---:|:---:|

@@ -2,11 +2,14 @@
 
 **관광객이 몰리는 곳에서 주변 상권으로**
 
+[← 전체 프로젝트](../../README.md)　·　[팀 저장소](https://github.com/Seongwoo97/MBCA-Team-Project)　·　[개인 대시보드](https://github.com/Seongwoo97/MBCA-Team-Project/blob/main/%EC%9D%B4%EC%84%9D%EC%9B%90%20%ED%8C%8C%EC%9D%BC/%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C/%EA%B0%9C%EC%9D%B8%EC%9A%A9/%EB%82%B4%EA%BA%BC%20%EB%B6%84%EC%84%9D%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C.html)　·　[PDF 24쪽](https://sukwon-dev.broaddeer.chatgpt.site/assets/sukwon-portfolio.pdf#page=24)
+
+| 4인 팀 | pandas · Plotly |
+| --- | --- |
+| **담당** | 관광소비액 단위와 연월 통일, 16개 구·군의 신규·폐업 집계와 순위상관 분석 |
+| **분석 결과** | 2025년 부산 전체는 신규가 4,346곳 더 많았지만 5개 구·군은 폐업이 더 많았습니다. |
+
 관광객이 늘었는데도 문을 닫는 가게가 많다는 게 모순처럼 보였습니다. 처음엔 관광객이 일부 지역에만 몰려서 그렇다고 생각했습니다.
-
-4인 팀 프로젝트 · 소비액 단위와 연월 통일, 16개 구·군의 신규·폐업 사업자 비교
-
-[← 전체 프로젝트](../../README.md)　·　[팀 저장소](https://github.com/Seongwoo97/MBCA-Team-Project)
 
 | 팀 대시보드의 구·군 비교 | 폐업 위치 히트맵 |
 |:---:|:---:|
